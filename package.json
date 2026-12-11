@@ -1,0 +1,40 @@
+{
+  "name": "deepgram-turn-grouper",
+  "version": "0.1.0",
+  "description": "Group Deepgram diarized transcripts into clean speaker turns using paragraphs, short-flip smoothing and role labels.",
+  "keywords": [
+    "deepgram",
+    "diarization",
+    "speaker-turns",
+    "transcript",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "Juan Sebastián Suescún Gil",
+  "type": "module",
+  "main": "./build/index.js",
+  "types": "./build/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./build/index.d.ts",
+      "import": "./build/index.js"
+    }
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json",
+    "test": "node --test test/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^6.0.3"
+  }
+}
